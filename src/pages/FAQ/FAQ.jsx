@@ -9,9 +9,9 @@ function FAQ() {
         "DECaF, or the Disciplines of Engineering Career Fair, is an annual, student-run career fair organized by the Triton Engineering Student Council at UC San Diego. It connects engineering students with recruiters from various industries."
     },
     {
-      question: "When and where does DECaF Fall 2026 take place?",
+      question: "When and where does DECaF Winter 2027 take place?",
       answer:
-        "DECaF Fall 2026 will be held on October 13th, 2026, from 10 AM to 2 PM at the Price Center West Ballroom A, UC San Diego."
+        "DECaF Winter 2027 will be held on January 26th, 2027, from 10 AM to 2 PM at the Price Center West Ballroom A, UC San Diego."
     },
     {
       question: "How can I get more information?",
@@ -24,7 +24,7 @@ function FAQ() {
     {
       question: "How can my company participate?",
       answer:
-        "Companies interested in participating can find the registration link on the home page. The deadline for registration is October 1st, 2026."
+        "Companies interested in participating can find the registration link on the home page. The deadline for registration is January 13th, 2027."
     },
     {
       question: "Are there any costs associated with participating?",
